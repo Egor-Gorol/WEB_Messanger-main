@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Мої друзі</title>
+</head>
+<body>
+    <h1>Мої друзі</h1>
+
+    {% if friends %}
+        <ul>
+            {% for friend in friends %}
+                <li>{{ friend.username }} — {{ friend.email }}</li>
+            {% endfor %}
+        </ul>
+    {% else %}
+        <p>У вас ще немає друзів.</p>
+    {% endif %}
+</body>
+</html>
